@@ -1,0 +1,54 @@
+portfolio_item:
+  name: Quarterly Intake for Customer Support Automation
+  idea_type: process-improvement
+  summary: Reduce manual triage by routing repetitive support requests through a guided intake flow.
+  problem_statement: Support leads spend too much time sorting low-complexity requests before assigning them to specialists.
+  target_outcome: Cut manual triage time by at least 30 percent while improving response consistency.
+  requested_decision: approve discovery sprint
+
+sponsor:
+  executive_sponsor: Maya Chen
+  business_owner: David Ortiz
+  requested_by: Priya Shah
+  intake_date: 2026-05-24
+
+value_case:
+  strategic_alignment: Supports the annual service-efficiency target and reduces handoff delays.
+  expected_benefits:
+    - Faster first-response times for common requests
+    - Lower manual routing effort for the support operations team
+    - Better consistency in escalation criteria
+  success_metrics:
+    - 30 percent reduction in manual triage time
+    - First-response SLA above 95 percent for tier-1 requests
+    - Fewer than 5 percent of tickets rerouted after initial assignment
+
+cost_profile:
+  budget_estimate_usd: 85000
+  spend_type: operating-expense
+  target_start: 2026-06-10
+  target_finish: 2026-08-15
+  staffing_plan: 1 product lead, 1 workflow engineer, and part-time support SMEs
+
+risks:
+  - name: Intake form complexity slows adoption
+    severity: medium
+    mitigation: Pilot the flow with one support queue and trim required questions after user feedback.
+  - name: Routing rules miss edge cases
+    severity: high
+    mitigation: Keep specialist override available during the first month and review exception tickets weekly.
+
+dependencies:
+  - name: Support taxonomy cleanup
+    owner: Service Operations
+    status: in-progress
+  - name: FAQ content refresh
+    owner: Knowledge Management
+    status: not-started
+
+approval_status:
+  portfolio_stage: review
+  funding_status: pending
+  architecture_review: approved
+  security_review: pending
+  legal_review: waived
